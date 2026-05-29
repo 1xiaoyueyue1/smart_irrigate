@@ -1,1 +1,1 @@
-# smart_irrigate
+# 基于阿里云STM32智能灌溉系统
